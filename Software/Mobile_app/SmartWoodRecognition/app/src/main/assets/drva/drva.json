@@ -1,0 +1,175 @@
+{
+  "opis": "Podaci o drvima za aplikaciju. 'kljuc' MORA biti isti kao u assets/model/labels.txt. 'slika' = datoteka u assets/drva/slike/. 'izvor' = literatura, 'autori' = autori teksta. Prazan tekst ili izostavljeno polje = taj dio se ne prikazuje u aplikaciji.",
+  "drva": [
+    {
+      "kljuc": "aris",
+      "slika": "aris.jpg",
+      "ime": "Ariš",
+      "drugaImena": [
+        "Europska ariševina",
+        "Larix decidua Mill.",
+        "European larch"
+      ],
+      "rasprostranjenost": "Raste u Alpama, Sudetima i Karpatima, te u južnom dijelu Poljske, gdje tvori odijeljene areale i posebne rase (ekotipovi).",
+      "stablo": "Stablo obične ariševine je visoko 30 do 40 m s ravnim vitkim deblom visokim do 20 m srednjeg promjera do 1 m. Krošnja je usko čunjasta i dosta rijetka s uglavnom vodoravnim granama. Kora je u mladosti glatka i pepeljasto siva, u starosti je uzdužno krupno izbrazdana crveno smeđa.",
+      "drvo": {
+        "makroskopskaObiljezja": "Drvo ariša je crvene do crveno smeđe srži sa smolenicama. Bijel je žućkasto do crvenkasto bijela širine 15 do 30 mm. Godovi su markantni s oštrim prijelazom ranog drva u kasno. Zone kasnog drva su izrazito tamne.",
+        "mikroskopskaObiljezja": "Traheide su poredane u pravilne radijalne nizove. Dvostruka debljina staničnih stijenki traheida ranog drva iznosi 3,4 ... 5,9 ... 8,2 µm, a traheida kasnog drva 6,7 ... 8,9 ... 11,4 µm. Širina lumena traheida ranog drva je 35,5 ... 43,0 ... 55,0 µm, a kasnog drva 4,6 ... 13,0 ... 21,4 µm. Dužina traheida iznosi 2,3 ... 3,4 ... 4,3 mm, a volumni udio u drvu 89,0 ... 91,2 ... 93,0 %. Drvni traci su jednoredni i višeredni sa smolenicama u sredini. Visoki su 7 do 13, rjeđe 20 stanica. Traheide trakova glatkih stijenki nalaze se uglavnom uz rubove trakova u jednom do dva niza. Volumni udio trakova je 7,0 ... 8,8 ... 11,0 %. Smolenice su debelostjenog epitela, aksijalne se uglavnom nalaze u kasnom drvu.",
+        "fizickaSvojstva": "",
+        "mehanickaSvojstva": ""
+      },
+      "tehnoloskaSvojstva": {
+        "obradivost": "Mehanički se dobro obrađuje, iako nešto teže nego većina četinjača. Optimalna brzina rezanja je 30 m/s. Čisti materijal ravne žice može se glatko obraditi. Tvrde kvrge mogu oštetiti oštrice alata, a nepravilna žica uzrokuje čupavu površinu. Kod čavlanja se preporuča predbušenje.",
+        "susenje": "Ariševina se suši prilično sporo uz sklonost vitoperenju i pucanju. Kada je dobro osušena, rad u uporabi joj je malen.",
+        "trajnost": "Europska ariševina se ističe po velikoj prirodnoj trajnosti i otpornosti na truljenje, a uz to ima mali udio slabo trajne bjeljike. Trajnija je od borovine no ne tako kao hrastovina. Tamo gdje se zahtijeva trajnost u uvjetima na otvorenom prostoru, a posebice u dodiru s tlom, npr. ograde, preporuča se obrada kemijskim zaštitnim sredstvima.",
+        "uporaba": "Zbog svoje izuzetne čvrstoće i trajnosti, ariševina je posebno pogodna za vanjske radove kao građevno i tehničko drvo, te u vodogradnjama, kao rudničko drvo, za letve vođice, jarbole, pragove, stupove za vodove, za tornjeve-antene, silose, za kace, bačve, drvene cijevi i šindru, te za zidne obloge. Iako sve širom uporabom zaštitnih sredstava prirodna trajnost drva postaje manje važna nego nekad, ipak se prednost ariševine u tom pogledu cijeni tamo gdje zaštićeno drvo nije dostupno.",
+        "sirovina": "Obla građa dužine 3 do 10 m, promjera 0,2 do 1 m, rezana građa, furnir, četvrtače. Sirovo drvo je vrlo raznolike kakvoće. Vrlo je cijenjeno drvo s umjereno brdovitih terena alpske provenijencije i godovima širine od 1 do 2 mm.",
+        "napomena": "Sličnih svojstava je i japanska ariševina (Larix leptolepis). Sibirska ariševina (L. sibirica) je vrlo uskih godova, kakvoće za građevnu stolariju."
+      },
+      "izvor": "Vrste drva s naslovnica časopisa, DRVNA INDUSTRIJA 70, Sveučilište u Zagrebu, Šumarski fakultet, Zagreb, 2019.",
+      "autori": "Jelena Trajković, Radovan Despot"
+    },
+    {
+      "kljuc": "bijeli_hrast_americki",
+      "slika": "bijeli_hrast_americki.jpg",
+      "ime": "Američki bijeli hrast",
+      "drugaImena": [
+        "Bijeli hrast",
+        "Quercus alba L.",
+        "American white oak"
+      ],
+      "rasprostranjenost": "Stabla Quercus alba L. nalazimo na istoku Sjedinjenih Američkih država (Južni Maine, Jugoistočna Minesota, Južni i Istočni Teksas, Sjeverna Florida); Kanada (Južni Quebec, Ontario). Rastu u nizinskim i brežuljkastim predjelima, u zajednici s crvenim hrastom, hikorijem, eukaliptusom, magnolijom i američkim tulipanovcem.",
+      "stablo": "Visina stabla doseže 15 - 20 (30) metara. Čisto deblo dugo je do 15 m, a prsni mu je promjer od 0,6 do 1,2 m. Debla su valjkastog oblika. Kora drva je debela, smeđa.",
+      "drvo": {
+        "makroskopskaObiljezja": "Bjeljika je bijelkasta do okerasta, a široka je 2 - 8 cm. Srž drva je žutosmeđa do svijetlosmeđa, katkad smeđa. Tekstura drva je gruba i dekorativna. Drvo je prstenasto porozno. Granica goda je vidljiva. Pore ranog drva i krupni drvni traci na poprečnom su presjeku dobro vidljivi golim okom, a pore kasnog drva vidljive su tek s povećalom. Krupni su drvni traci na tangentnom presjeku visoki do 40 mm.",
+        "mikroskopskaObiljezja": "Drvo je prstenasto porozno. Traheje ranog drva pojedinačno su raspoređene ili se pojavljuju u parovima. Traheje kasnog drva raspoređene su radijalno klinasto. Promjer traheja ranog drva iznosi 100 ... 325 ... 425 mikrometara, a gustoća im je 2 ... 3 ... 5 na 1 mm2 poprečnog presjeka. Promjer traheja kasnog drva je 20 ... 30 ... 40 mikrometara, a gustoća im je 26 ... 38 ... 50 na 1 mm2 poprečnog presjeka. Volumni udio traheja iznosi oko 25 %. Traheje ranog drva u srži su ispunjene tilama. Aksijalni je parenhim nepravilno vrpčast (vrlo je uzak), a u kasnom drvu „razbacan“ do mrežast. Volumni udio aksijalnog parenhima iznosi oko 4 %. Staničje drvnih trakova je homogeno. Drvni se traci pojavljuju u dvije različite veličine, jednoredni i krupni. Jednoredni su visoki 30 ... 40 ... 65 mikrometara, a široki 6 ... 16 ... 24 mikrometara. Krupni su drvni traci visoki 90 ... 260 ... 480 mikrometara, a široki 100 ... 215 ... 300 mikrometara. Gustoća drvnih trakova je 8 ... 9 na 12 mm. Njihov volumni udio iznosi oko 22%. Drvna vlakanca su libriformska, vlaknaste i vazicentrične traheide. Dugačka su 1030 ... 1360 ... 1770 mikrometara. Debljina staničnih stijenki vlakanaca iznosi 2,8 ... 4,5 ... 6,1 mikrometara, a promjeri njihovih lumena su 5,3 ... 7,5 ... 9,6 mikrometara. Volumni je udio vlakanaca oko 49 %.",
+        "fizickaSvojstva": "",
+        "mehanickaSvojstva": ""
+      },
+      "tehnoloskaSvojstva": {
+        "obradivost": "Drvo se dobro ručno i strojno obrađuje. Dobro se lijepi, površinski obrađuje, čavla i vijča. Preporučuje se provesti predbušenje. Mokro drvo u dodiru sa željezom mijenja boju u plavo crnu.",
+        "susenje": "Drvo se dobro i polako suši. Ima malu sklonost promjeni oblika i raspucavanju.",
+        "trajnost": "Prema normi HRN 350-2, 2005, srž drva Quercus alba L. otporna je na gljive uzročnice truleži (razred otpornosti 2) i osjetljiva je na napad termita (razred otpornosti M). Srž je slabo permeabilna (razred 4). Po trajnosti pripada razredu 3 i stoga se nezaštićena može koristiti u interijeru i eksterijeru ali ne u dodiru s tlom.",
+        "uporaba": "Drvo se upotrebljava za izradu furnira, namještaja, podova, prozora i vrata, stuba, željezničkih pragova, rudničkog drva, bačava, lijesova.",
+        "sirovina": "Drvo se isporučuje u obliku trupaca, odnosno kao piljena građa.",
+        "napomena": "Quercus alba za sada se ne nalazi na popisu ugroženih vrsta međunarodne organizacije CITES, niti na popisu međunarodne organizacije IUCN. Vodi se kao vrsta drva najmanje zabrinjavajućeg opstanka. Drvo sličnih svojstava imaju vrste Quercus macrocarpa Michx., Q. muehlenbergii Engelm., Q. lyrata Walt., Q. stellata Wangenh., Q. michauxii Nutt., Q. prinus L., Q. bicolor Willd., Q. alba var: latilobs Sarg. Svih osam navedenih vrsta pripadaju skupini bijelih hrastova među koje se ubrajaju i europski Q. robur L. i Q. petraea (Matt.) Liebl. U uporabi se drvo Q. alba može zamijeniti drvom prvih dviju vrsta. Na lokalnim su tržištima bijeli hrastovi poznati i pod imenom rock oak, basket oak, yellow oak, cow oak. Glede tehničkih svojstava drva, razlike među tim vrstama vrlo su malene. Općenito, drvo svih nabrojenih američkih i europskih hrastova iz iste sekcije (Leucobalanus) po tehničkim se svojstvima neznatno razlikuju."
+      },
+      "izvor": "Vrste drva s naslovnica časopisa, DRVNA INDUSTRIJA 70, Sveučilište u Zagrebu, Šumarski fakultet, Zagreb, 2019.",
+      "autori": "Jelena Trajković, Bogoslav Šefc"
+    },
+    {
+      "kljuc": "bukva",
+      "slika": "bukva.jpg",
+      "ime": "Bukva",
+      "drugaImena": [
+        "Obična bukovina",
+        "Europska bukovina",
+        "Fagus sylvatica L.",
+        "Beech"
+      ],
+      "rasprostranjenost": "Europska bukva je drvo rasprostranjeno u zapadnoj, srednjoj i južnoj Europi. Najbolje uspijeva u umjereno toploj klimi s dosta oborina. Zbog toga je kod nas najbujnija na sjevernim padinama planina, ali uspijeva i na rubu submediteranske oblasti, na južnim i zapadnim stranama, gdje su oborine zbog veće nadmorske visine vrlo obilne.",
+      "stablo": "Stablo obične bukve je visoko do 40 m s glatkim ravnim deblom visokim 15 do 20 m srednjeg promjera 0,9 do 1 m. Krošnja joj je u mladosti čunjasta, kasnije metlasta, s jakim granama koje rastu pod kutem nešto većim od 45°. Kora mlade bukve je glatka, tamnomaslinastozelena do sivosmeđa, sjajna; kod starih stabala sedefastog sjaja, srebrnastosiva, prekrivena lišajima.",
+      "drvo": {
+        "makroskopskaObiljezja": "Drvo je bjelkasto do vrlo blijedo smeđe, a stajanjem na zraku potamni do lagano crvenkasto smeđe boje. Neka stabla stvaraju tamnije obojen srednji dio tj. crveno srce (fakultativno obojena srž) s tamnim prugama. Široki drvni traci vidljivi su bez povećala. Na poprečnom i tangentnom presjeku zauzimaju 1/10 površine, a na radijalnom presjeku daju svilenkasti sjaj. Na poprečnom presjeku uočljivi su godovi. Drvo je rastresito porozno sa sitnim i brojnim porama, koje se ne vide bez povećala.",
+        "mikroskopskaObiljezja": "Pore su brojne, pojedinačne i u skupinama. Prema kasnom drvu veličina i broj pora postupno se smanjuje. Promjer im je od 30 do 100 µm, gustoća od 80 do 160 na 1 mm2 poprečnog presjeka, a volumni udio u drvu od 22,2 do 37,8 %. Članci traheja ranog drva imaju jednostavnu perforaciju, dok u kasnom drvu perforacija članaka traheja može biti ljestvičasta. Aksijalni parenhim je apotrahealan s volumnim udjelom od 4 do 5,5 % u drvu. Staničje trakova je homogeno. Traci su nepravilno raspoređeni jednoredni i mnogoredni. Široki mnogoredni drvni traci su na poprečnom presjeku na granici goda prošireni. Visina širokih trakova je od 0,5 do 4 mm, a širina im je od 0,03 do 0,2 mm. Visina jednorednih trakova je od 0,06 do 1 mm, a širina im je od 0,02 do 0,06 mm. Ukupni volumni udio drvnih trakova je od 22,5 do 30 %. Drvna vlakanca su libriformska, vlaknaste traheide i vaskularne traheide. Duljina im se kreće od 0,6 do 1,3 mm, debljina staničnih stijenki iznosi od 1,8 do 5,25 µm, promjer im je od 5,3 do 16,4 µm. Volumni udio drvnih vlakanaca je između 34,5 i 43,6 %.",
+        "fizickaSvojstva": "",
+        "mehanickaSvojstva": ""
+      },
+      "tehnoloskaSvojstva": {
+        "obradivost": "Bukovina se općenito dobro obrađuje bilo ručno ili strojno, naročito se dobro tokari. Dobro se ljušti, a valjkasti oblik trupaca dozvoljava kružno ljuštenje za šperploče. Bez poteškoća se lijepi i može se obojiti lazurama tako da odgovara hrastovini, mahagonijevini ili orahovini. Bukovina se izuzetno dobro savija omekšana parenjem. Uspješno se savijaju komadi s kvrgama i komadi nepravilne građe.",
+        "susenje": "Bukovina se može prilično brzo osušiti, ali je podložna pucanju i vitoperenju za vrijeme sušenja i utezanje je prilično veliko. Dimenzionalni rad drva također je prilično velik.",
+        "trajnost": "Nezaštićeno prirodno drvo nije otporno na napad ksilofagnih insekata i gljiva truležnica. Prilično se dobro može zaštititi raznim postupcima zaštite kao npr. vrućim i hladnim potapanjem u zaštitna sredstva bez tlaka, ili tlačnim postupcima zaštite. Fakultativno obojena srž (crveno srce) vrlo je nepermeabilna i teško se impregnira.",
+        "uporaba": "U Europi je bukovina najzastupljenija vrsta drva listača. Njena vrlo dobra mehanička i tehnološka svojstva omogućuju joj široku primjenu. Najviše se upotrebljava u industriji ljuštenog furnira, pokućstva (savijeno), a naročito stolica, u parketarstvu, kolarstvu, bačvarstvu i tokarstvu, za držala i ručke alata i oruđa, za dijelove strojeva, kundake, sportske potrepštine, klompe (cokule), za vlaknatice i iverice. Kemijski zaštićena pogodnim postupcima, bukovina se može koristiti i za konstrukcije na otvorenom, u vodogradnji i brodogradnji te za željezničke pragove. Bukovina je također celulozno i ogrijevno drvo.",
+        "sirovina": "Bukovina se može nabaviti u obliku trupaca za oplatice, ljuštenje i piljenje, piljene građe, ljuštene robe i cijepane robe.",
+        "napomena": "Sličnih svojstava je drvo američke bukve (Fagus grandifolia Ehrh.), japanske bukve (Fagus crenata Blume) i orijentalne bukve (Fagus orientalis Lipsky)."
+      },
+      "izvor": "Vrste drva s naslovnica časopisa, DRVNA INDUSTRIJA 70, Sveučilište u Zagrebu, Šumarski fakultet, Zagreb, 2019.",
+      "autori": "Jelena Trajković, Radovan Despot"
+    },
+    {
+      "kljuc": "eu_orah",
+      "slika": "eu_orah.jpg",
+      "ime": "Europski orah",
+      "drugaImena": [
+        "Obična orahovina",
+        "Europska orahovina",
+        "Juglans regia L.",
+        "Walnut"
+      ],
+      "rasprostranjenost": "Obični orah rasprostranjen je od Himalaje preko Transkavkazije, Irana i Male Azije do Balkanskog poluotoka gdje spontano raste u Makedoniji, Crnoj Gori, Bosni i Hercegovini. Raste u šumama i šikarama na toplijim položajima, često u zaklonjenim riječnim klancima.",
+      "stablo": "Stablo običnog oraha je visoko 15 do 20 m. Čisto valjkasto deblo rijetko kad je duže od 6 m i šire od 1 m. Krošnja mu je široko ovalna do okruglasta, s jakim granama. Kora debla je u mladosti glatka, pepeljasta do maslinasto siva, kasnije postaje uzdužno, srednje duboko izbrazdana i sivocrna.",
+      "drvo": {
+        "makroskopskaObiljezja": "Širina sivobijele do crvenkasto bijele bjeljike je promjenljiva. Boja srži vrlo je promjenljiva. Obično je sivkasto smeđa s nepravilnim tamnim prugama. Na širokim piljenicama razlikuju se tri zone: prava srž koja je tamnija od ostalog dijela; bjeljika koja je znatno svjetlija; područje između bjeljike i srži, koje je često blago ružičasto smeđe. Tekstura je gruba, ali i vrlo ukrasna. Pore i godovi dobro su vidljivi golim okom.",
+        "mikroskopskaObiljezja": "Drvo je rastresito porozno do poluprstenasto porozno. Traheje su malobrojne (oko 5 na 1 mm2 poprečnog presjeka), pojedinačne i u kratkim radijalnim nizovima, promjera do 240 µm. Volumni udio pora je oko 12 %. Uzdužni parenhim je zonalno difuzan s volumnim udjelom od oko 8 %. Staničje drvnih trakova je difuznog rasporeda, homogeno. Drvni traci su široki od 1 do 5 stanica, visoki do 40 stanica, gustoće od 6 do 8 na 1 mm tangentnog smjera. Udio trakova je oko 16 %. Mehanički elementi su tanjih i debljih staničnih stijenki (od 1,35 do 2,85 µm) i širokih lumena (od 9,5 do 25,5 µm), dužine 1 do 2 mm. Udio mehaničkih elemenata je oko 64 %.",
+        "fizickaSvojstva": "",
+        "mehanickaSvojstva": ""
+      },
+      "tehnoloskaSvojstva": {
+        "obradivost": "Orahovina se dobro obrađuje, parenjem mijenja boju, vrlo dobro se polira. Vrlo dobro se savija. Mokro drvo se pri dodiru sa željezom i čelikom oboji crno plavo.",
+        "susenje": "Orahovina se suši dobro iako sporo, sa sklonošću skorjelosti u debelom materijalu.",
+        "trajnost": "Trupci su podložni napadu krasnika (Buprestidae). Bjeljika je podložna napadu bjeljikara (Lyctidae) i kuckara (Anobidae). Srž je prirodno srednje trajna i nepropusna za zaštitna sredstva za razliku od bjeljike koja je prirodno slabo trajna, ali propusna.",
+        "uporaba": "Bilo kao furnir ili kao puno drvo, orahovina je tradicionalno vrlo cijenjena u proizvodnji prvorazrednog pokućstva. Ukrasni furniri nepravilne teksture (mazer) mogu se dobiti iz žilišta, kvrga i rašlja relativno malog broja stabala. Orahovina se koristi za izradu galanterije, naročito tokarene robe, a vrlo je poželjna za izradu kundaka, sportske i ukrasne robe i glazbala.",
+        "sirovina": "Orahovina dolazi u obliku trupaca, piljene građe i furnira.",
+        "napomena": "Sličnih svojstava i uporabe su crna (Juglans nigra L.) i siva orahovina (J. cinerea L.), obje iz Sjeverne Amerike."
+      },
+      "izvor": "Vrste drva s naslovnica časopisa, DRVNA INDUSTRIJA 70, Sveučilište u Zagrebu, Šumarski fakultet, Zagreb, 2019.",
+      "autori": "Jelena Trajković, Radovan Despot"
+    },
+    {
+      "kljuc": "jasen",
+      "slika": "jasen.jpg",
+      "ime": "Jasen",
+      "drugaImena": [
+        "Obična jasenovina",
+        "Fraxinus excelsior L.",
+        "European ash"
+      ],
+      "rasprostranjenost": "Obični je jasen izrazito srednjoeuropsko drvo. Rasprostire se na sjeveru do južne Norveške i Švedske, na istoku do preko koljena rijeke Volge, a na zapad do Portugala i Engleske (Škotske). U južnoj Europi javlja se u manjim sastojinama, ili pojedinačno, na planinama Apeninskog i Balkanskog poluotoka, u Pirinejima, na Krimu, te na planinama Male Azije, koje se pružaju uz obale Crnog mora. Pretežno je rasprostranjen kao drvo planinskih šuma ili viših riječnih dolina.",
+      "stablo": "Stablo je visoko do 30 m, sa čistim deblom oko 15 m, srednjeg promjera oko 1 m. Kora mu je u mladosti glatka, zelenkastosiva, a u starijoj dobije žutosiva, površinski ispucala sa plitkim uzdužnim brazdama. Krošnja je široko ovalna zaobljena s dugim granama, koje su većinom uspravljene.",
+      "drvo": {
+        "makroskopskaObiljezja": "Bjeljika i srž su jednake boje (bakuljavo drvo). Srž povremeno sadrži nepravilno tamno smeđe ili crno srce. Bjeljika je vrlo široka bjelkasta ili žućkasta. Drvo je prstenasto porozno sa porama kasnog drva pojedinačno i u skupinama. Pore ranog drva su krupne i tvore prstenove jasno odijeljene od kasnog drva. Drvni traci su tanki i niski, nevidljivi golim okom.",
+        "mikroskopskaObiljezja": "Traheje ranog drva su ovalne do okrugle, stoje pojedinačno i u parovima, raspoređene u jedan do četiri reda. Vrlo su velike, tangentnog promjera do 350 µm. Traheje kasnog drva su rijetko raspoređene i debelostjene, stoje pojedinačno, u parovima i kratkim radijalnim nizovima. Sitne su, srednjeg promjera 50 µm. Perforacija članaka traheja je potpuna. Volumni udio traheja u građi drva je 4,7 ... 12,1 ... 21,3 %. Drvni traci su homocelularni, uglavnom dvoredni i troredni. Visoki su prosječno 10 stanica, gustoće 7 do 10/mm u tangentnom smjeru. Udio trakova u drvu iznosi 14 do 16%. Drvna su vlakanca duga od 150 do 1600 µm, promjera lumena od 5,3 do 24 µm, sa staničnom stijenkom debljine 0,75 do 2,55 µm. Udio u građi drva je od 50 do 72,4 %. Aksijalni parenhim nalazi se uz i oko traheja i skupina traheja, te uz granicu goda, sa udjelom u građi drva od 5,7 do 15,2 %.",
+        "fizickaSvojstva": "",
+        "mehanickaSvojstva": ""
+      },
+      "tehnoloskaSvojstva": {
+        "obradivost": "Dobro se obrađuje, slabo se moči i dobro polira. Lijepi se dobro.",
+        "susenje": "Prirodno sušenje ne predstavlja poteškoće i suši se prilično brzo. U komorama se može sušiti sasvim lako pri nižim temperaturama, inače se krivi i puca na čelima. Ako se uslijed sušioničkog sušenja pojavi iskrivljenost, drvo jasena dobro reagira na rekondicioniranje parom visoke temperature.",
+        "trajnost": "U vlažnim uvjetima drvo nije otporno na napad gljiva, a u suhim uvjetima podložno je napadu kuckara (Anobidae) bjeljikara (Lichtidae). Jasenovina se ne da lako tretirati sredstvima za zaštitu drva.",
+        "uporaba": "Jasenovina se upotrebljava vrlo mnogo i raznoliko, što ovisi o kakvoći koja je prilično promjenljiva. Štoviše, jasenovini je vrlo teško naći zamjenu, bilo nekom drugom vrstom drva, bilo nekim drugim materijalom. Drvo najviše kakvoće s tehničkog gledišta ističe se svojom žilavošću i dobrim svojstvima savijanja te se upotrebljava prvenstveno za sportsku robu (tenis i drugi reketi, palice za hockey i baseball, štapići za kriket, biljarski štapovi, gimnazijske sprave, itd.), za ručke alata kao što su sjekire i čekići, motike, lopate i grablje. Posljednjih se godina sportska roba, od koje se zahtijevaju sve veća dostignuća, dobiva lameliranjem, upotrebom rezanih i ljuštenih furnira. Značajne količine jasenovine upotrebljavaju se u brodogradnji za savijane dijelove i ruda kormila, vesla, čaklje, sponje i rebra za kanue i čamce presvučene platnom (sklopivi kajaci). Upotrebljava se za dijelove prijevoznih sredstava i poljodjelskih sprava gdje su važni žilavost i težina, kao i za galanterijsku tokarenu robu, savijene drške štapova i kišobrana te za dijelove namještaja.",
+        "sirovina": "Obla građa dužine 2 do 12 m, promjera 0,2 do 1 m, rezana građa, furnir, četvrtače, letvice.",
+        "napomena": "Drvo američkog jasena (Fraxinus americana L.) sličnih je svojstava i namjene, dok je drvo japanskog jasena (Fraxinus mandsurica Rupr.) obično svijetlo smeđe, tamnije boje od običnog jasena i upotrebljava se za svrhe gdje žilavost nije od primarnog značenja."
+      },
+      "izvor": "Vrste drva s naslovnica časopisa, DRVNA INDUSTRIJA 70, Sveučilište u Zagrebu, Šumarski fakultet, Zagreb, 2019.",
+      "autori": "Božidar Petrić, Jelena Trajković"
+    },
+    {
+      "kljuc": "jela",
+      "slika": "jela.jpg",
+      "ime": "Jela",
+      "drugaImena": [
+        "Obična jelovina",
+        "Abies alba Mill.",
+        "Silver fir"
+      ],
+      "rasprostranjenost": "Obična jela je planinsko drvo. Optimalno se razvija na visinama između 1000 - 1600 m, pretežno na sjevernim ekspozicijama. Rasprostranjena je u središnjoj, jugozapadnoj i južnoj Europi, na Pirinejima, središnjoj Francuskoj, zapadnim Alpama, Apeninskom i Balkanskom poluotoku, Vogezima i Švicarskoj. U Austriji, Njemačkoj, Sudetima i na Karpatima manje je rasprostranjena nego smreka. Voli svježa, hladnija, mineralima bogata, humozna tla i ljeti toplu, a zimi umjereno blagu klimu s dosta zračne vlage.",
+      "stablo": "Stablo obične jele je visoko do 40 m s ravnim vitkim deblom visokim do 20 m srednjeg promjera do 1 m. Krošnja mladih stabala je čunjasta, a kasnije valjkasta. U starih stabala vrh je tanjurast. Grane su u pršljenovima izrazito etažnog rasporeda. Kora je u mladosti glatka, tanka, bijelo siva do zeleno siva, u starosti od 40 do 60 godina stvara se pločasto raspucani lub. Ljuske luba su oštrih ili zaobljenih rubova i glatke s bjelkastim sjajem.",
+      "drvo": {
+        "makroskopskaObiljezja": "Obična jelovina je žućkastobijela do crvenkastobijela, bez sjaja i s neobojenom srži. Sirova srž manje je vlažna od sirove bjeljike. Godovi su uočljivi s postupnim prijelazom ranog u kasno drvo.",
+        "mikroskopskaObiljezja": "Traheide su poredane u pravilne radijalne nizove. Dvostruka debljina staničnih stijenki traheida ranog drva iznosi 2,2 ... 3,7 ... 5,1 µm, a traheida kasnog drva 6,6 ... 9,0 ... 12,3 µm. Širina lumena traheida ranog drva je 21,1 ... 34,6 ... 52,4 µm, a kasnog drva 6,8 ... 16,2 ... 24,6 µm. Dužina traheida iznosi 3,4 ... 4,3 ... 4,6 µm, a volumni udio u drvu 88,0 ... 90,4 ... 91,6 %. Drvni traci su isključivo jednoredni homocelularni. Visoki su 10 do 25 stanica. Volumni udio trakova je 8,4 ... 9,6 ... 12,0 %. Aksijalni parenhim je granični i vrlo rijedak.",
+        "fizickaSvojstva": "",
+        "mehanickaSvojstva": ""
+      },
+      "tehnoloskaSvojstva": {
+        "obradivost": "Jelovina se mehanički dobro obrađuje. Lagano se ljušti i cijepa. Dobro drži čavle i vijke. Dobro se lijepi.",
+        "susenje": "Suši se dobro uz malu sklonost vitoperenju i pucanju.",
+        "trajnost": "Jelovina je prirodno slabo trajno drvo, neotporno na ksilofagne insekte i gljive. U našem podneblju su najopasnije gljive uzročnice smeđe truleži Gloeophyllum abietinum i Gloeophyllum trabeum. Zbog slabe propusnosti jelovina se teško impregnira.",
+        "uporaba": "Jelovina je, slično smrekovini, dobro građevno drvo za unutarnju gradnju i krovišta, te za vodogradnju i stupove (impregnirana). Također se koristi za izradu pokućstva, furnira, ploča vlaknatica, te u proizvodnji celuloze i papira. Upotrebljava se i za posebne proizvode kao što su rezonantne kutije glazbala, cijevi orgulja, ambalažu i dr.",
+        "sirovina": "Obla građa dužine 3 do 10 m, promjera 0,2 do 1 m, piljena građa, furnirske ploče.",
+        "napomena": "Piljenu građu treba slagati uredno i ne pregusto, te osigurati slobodno prozračivanje s jedne strane piljenice. Dolaskom ljeta, okorana oblovina brzo puca, a sirovo okorano drvo naglo popljesnivi."
+      },
+      "izvor": "Vrste drva s naslovnica časopisa, DRVNA INDUSTRIJA 70, Sveučilište u Zagrebu, Šumarski fakultet, Zagreb, 2019.",
+      "autori": "Jelena Trajković, Radovan Despot"
+    }
+  ]
+}

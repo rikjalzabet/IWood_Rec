@@ -1,0 +1,65 @@
+# Python cache i kompajlirane datoteke
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtualna okruženja (npr. .venv, .venv_izvoz)
+.venv*/
+venv/
+env/
+ENV/
+
+# Lokalne putanje i tajne (predložak .env.primjer se commita)
+.env
+.env.*
+!.env.primjer
+!.env.example
+
+# Pakiranje
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# Testovi, lint i provjera tipova
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modeli i checkpointi (velike binarne datoteke)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.keras
+*.tflite
+
+# Zapisi treninga
+runs/
+wandb/
+mlruns/
+lightning_logs/
+*.log
+
+# IDE i OS
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db

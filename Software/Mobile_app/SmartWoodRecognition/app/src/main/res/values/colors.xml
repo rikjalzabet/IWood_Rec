@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Boje drva (iste kao ui/theme/Color.kt) – za pozadinu prozora pri pokretanju -->
+    <color name="breza">#FFFBF6EF</color>
+    <color name="tamni_orah">#FF1A130E</color>
+</resources>
